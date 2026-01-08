@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">AdminQkart</string>
+    <!-- 
+    TODO: PASTE YOUR WEB CLIENT ID FROM THE FIREBASE CONSOLE HERE
+    1. Go to your Firebase project console.
+    2. Go to Authentication -> Sign-in method -> Google.
+    3. Under "Web SDK configuration", you will find the "Web client ID".
+    4. Copy that value and paste it below, replacing "PASTE_YOUR_WEB_CLIENT_ID_HERE".
+    -->
+    <string name="default_web_client_id">1018848848540-0dmoan5vrncvohhab6u17a370vagme4q.apps.googleusercontent.com</string>
+</resources>
